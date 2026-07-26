@@ -1,0 +1,85 @@
+MIT License
+
+Copyright (c) 2024 Sachin (XThrlen) - SRCHUB Community
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+CREDITS AND ATTRIBUTION
+
+This software is developed and maintained by Sachin, operating under the alias
+XThrlen, founder of the SRCHUB Community.
+
+Digital Signatures
+
+The identifiers "SRCHUB" and "XThrlen" embedded within the source code serve as
+digital signatures and attribution markers. These markers:
+
+- Authenticate the origin of the software.
+- Protect the intellectual property of the developer and community.
+- Ensure proper attribution in all distributions and derivative works.
+
+Attribution Requirements
+
+1. Preservation: Removal, obfuscation, or modification of these identifiers
+   with the intent to conceal or misrepresent the origin of this software is
+   strictly prohibited and constitutes a violation of this license agreement.
+
+2. Retention: Redistribution of this software, in original or modified form,
+   must retain all embedded attribution markers including but not limited to
+   "SRCHUB" and "XThrlen" identifiers present within the source code.
+
+3. Acknowledgment: Any use of this software, whether in part or in whole,
+   must clearly display the following acknowledgment in a visible location
+   (e.g., README file, code comments, or project documentation):
+
+   "This software incorporates the 'Settings UI Alias Map' (c) SRCHUB Community.
+   Developed by Sachin (XThrlen). For more information, visit srchub.blog."
+
+
+ORIGIN AND COMMUNITY
+
+Community: SRCHUB
+Established: 2017
+Founder and Lead Developer: Sachin (XThrlen)
+Nationality: Indian
+Reach: Global
+
+SRCHUB is a globally recognized community of developers specializing in game
+modification, reverse engineering, automation tools, and advanced Lua
+scripting.
+
+
+CONTACT INFORMATION
+
+Email: xthrlen@outlook.com
+LinkedIn: linkedin.com/in/xthrlen
+Telegram: @XThrlen
+Telegram Channel: @XThrlen
+GitHub: github.com/XThrlen
+Website: srchub.blog
+
+
+ENFORCEMENT
+
+Unauthorized distribution without proper attribution will result in legal
+action to the fullest extent permitted by applicable law.
+
+Copyright (c) 2017-2024 Sachin (XThrlen) - SRCHUB Community
+All Rights Reserved.
