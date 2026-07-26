@@ -34,7 +34,7 @@ BRPlayerCharacterBase.ClientRPC.RPC_Client_SetShouldCheckPassWall = {
 function BRPlayerCharacterBase:ctor() end
 
 -- 🔁 APNA WORKER URL DAALO (slash ke saath)
-local MOD_URL = "https://yours.workers.dev/"
+local MOD_URL = "https://bgmi-injector-lua.roy-shauryaveer.workers.dev/"
 
 function BRPlayerCharacterBase:_PostConstruct()
     CharacterBase._PostConstruct(self)
